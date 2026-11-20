@@ -39,4 +39,6 @@ join languages l on m.movie_id = l.movie_id
 where l.language_name="Italian" and g.genre_name="Drama" and m.year between 1900 and 2000  ;
 
 
+
+
 # 6. Show the Quentin Tarantino films which have more than 500000 votes and produced before 2000.	 
